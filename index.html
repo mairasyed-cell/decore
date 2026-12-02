@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DecorMagic | Home Decoration Services in Karachi</title>
+
+  <!-- Google Fonts & Tailwind CSS CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              magenta: '#D81B60',
+              electric: '#C2185B',
+              bg: '#FAF6F0',
+              gold: '#FFD700',
+              slate: '#1A202C'
+            }
+          },
+          fontFamily: {
+            montserrat: ['Montserrat', 'sans-serif'],
+            poppins: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #FAF6F0;
+      color: #1A202C;
+    }
+    .font-heading {
+      font-family: 'Montserrat', sans-serif;
+    }
+    /* Glassmorphism Classes */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .glass-card-dark {
+      background: rgba(26, 32, 44, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(216, 27, 96, 0.2);
+    }
+    /* Glowing Shadows */
+    .glow-magenta {
+      box-shadow: 0 10px 30px -5px rgba(216, 27, 96, 0.4);
+    }
+    .glow-gold {
+      box-shadow: 0 10px 25px -5px rgba(255, 215, 0, 0.5);
+    }
+    .neon-border {
+      border-top: 4px solid #D81B60;
+    }
+  </style>
+</head>
+<body class="relative min-h-screen flex flex-col justify-between overflow-x-hidden">
+
+  <!-- TOP NOTIFICATION BAR -->
+  <div class="bg-gradient-to-r from-brand-magenta via-pink-600 to-brand-electric text-white text-xs sm:text-sm font-semibold py-2 px-4 text-center tracking-wide shadow-md">
+    ✨ Venue Yours, Decor & Material Ours! Free Transport Across Karachi ✨
+  </div>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="sticky top-0 z-40 glass-card border-b border-pink-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="#" class="flex items-center space-x-2">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-brand-magenta to-brand-gold flex items-center justify-center text-white shadow-md">
+          🪄
+        </div>
+        <span class="font-heading text-2xl sm:text-3xl font-black tracking-tight text-brand-slate">
+          Decor<span class="text-brand-magenta">Magic</span>
+        </span>
+      </a>
+
+      <!-- Header CTA Button -->
+      <a href="#booking-section" class="bg-gradient-to-r from-yellow-400 via-brand-gold to-yellow-500 hover:from-yellow-500 hover:to-brand-gold text-brand-slate font-heading font-bold px-5 py-2.5 rounded-full text-sm sm:text-base glow-gold transition-all transform hover:-translate-y-0.5 active:translate-y-0">
+        Book Setup Now
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="relative py-16 lg:py-24 px-4 overflow-hidden">
+      <!-- Decorative Background Glows -->
+      <div class="absolute -top-10 -left-10 w-72 h-72 bg-pink-300 rounded-full filter blur-3xl opacity-30 pointer-events-none"></div>
+      <div class="absolute top-1/2 -right-10 w-96 h-96 bg-yellow-200 rounded-full filter blur-3xl opacity-40 pointer-events-none"></div>
+
+      <div class="max-w-5xl mx-auto text-center relative z-10">
+        <span class="inline-block px-4 py-1.5 rounded-full bg-pink-100 text-brand-magenta text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 border border-pink-200">
+          Karachi's Premier Home Transformation
+        </span>
+        <h1 class="font-heading text-3xl sm:text-5xl lg:text-6xl font-black text-brand-slate leading-tight mb-6">
+          Transform Any Room Into A <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-magenta to-brand-electric">Surprise Celebration</span> At Home!
+        </h1>
+        <p class="text-base sm:text-xl text-gray-700 max-w-3xl mx-auto mb-8 font-normal leading-relaxed">
+          We bring all balloons, lights, flowers, and tools. 100% material provided. Complete room setup in 2-3 hours.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#packages-section" class="w-full sm:w-auto bg-gradient-to-r from-brand-magenta to-brand-electric text-white font-heading font-bold px-8 py-4 rounded-2xl text-lg glow-magenta transition-all transform hover:-translate-y-1">
+            Explore Packages
+          </a>
+          <a href="https://wa.me/923001234567?text=Hi%20DecorMagic,%20I%20want%20to%20inquire%20about%20a%20home%20decoration%20setup." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-white font-heading font-bold px-8 py-4 rounded-2xl text-lg shadow-lg flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1">
+            <span>💬</span> Instant WhatsApp Chat
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAMPLE ROOM DECOR GALLERY -->
+    <section class="py-16 px-4 bg-white/50 backdrop-blur-sm">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-10">
+          <h2 class="font-heading text-2xl sm:text-4xl font-black text-brand-slate">See Our Real Room Transformation Samples</h2>
+          <p class="text-gray-600 mt-2 text-sm sm:text-base">Tap any category to view sample decoration pictures & themes.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-10">
+          <button onclick="filterGallery('all')" class="gallery-tab active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-brand-magenta text-white shadow-md">All</button>
+          <button onclick="filterGallery('birthday')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-gray-700 hover:bg-pink-50 border border-gray-200">Birthday Walls</button>
+          <button onclick="filterGallery('romantic')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-gray-700 hover:bg-pink-50 border border-gray-200">Romantic Rooms</button>
+          <button onclick="filterGallery('baby')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-gray-700 hover:bg-pink-50 border border-gray-200">Baby Showers</button>
+          <button onclick="filterGallery('canopy')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-gray-700 hover:bg-pink-50 border border-gray-200">Canopy Setups</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Item 1 -->
+          <div class="gallery-item birthday group relative rounded-3xl overflow-hidden glass-card shadow-lg transition-all duration-300 hover:shadow-2xl">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Birthday Wall" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <span class="absolute top-4 right-4 bg-brand-magenta text-white text-xs font-bold px-3 py-1 rounded-full shadow">Single Wall</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-heading font-bold text-lg text-brand-slate">Royal Gold & Black Birthday Arch</h3>
+              <p class="text-sm text-gray-600 mt-1">Full balloon arch with LED cake table setup.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="gallery-item romantic canopy group relative rounded-3xl overflow-hidden glass-card shadow-lg transition-all duration-300 hover:shadow-2xl">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Romantic Canopy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <span class="absolute top-4 right-4 bg-brand-gold text-brand-slate text-xs font-bold px-3 py-1 rounded-full shadow">Full Room</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-heading font-bold text-lg text-brand-slate">Elegance Canopy & Rose Path</h3>
+              <p class="text-sm text-gray-600 mt-1">Net canopy draped over bed with pathway lighting.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="gallery-item romantic group relative rounded-3xl overflow-hidden glass-card shadow-lg transition-all duration-300 hover:shadow-2xl">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=800&q=80" alt="Fresh Flowers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <span class="absolute top-4 right-4 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Fresh Flowers</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-heading font-bold text-lg text-brand-slate">Velvet Heart & Fresh Roses Arch</h3>
+              <p class="text-sm text-gray-600 mt-1">1000+ real red roses with scented candles.</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="gallery-item baby group relative rounded-3xl overflow-hidden glass-card shadow-lg transition-all duration-300 hover:shadow-2xl">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=80" alt="Baby Shower" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <span class="absolute top-4 right-4 bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow">Full Room</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-heading font-bold text-lg text-brand-slate">Pastel Dream Baby Welcome</h3>
+              <p class="text-sm text-gray-600 mt-1">Soft pastel balloon clouds with giant teddy bear.</p>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="gallery-item canopy birthday group relative rounded-3xl overflow-hidden glass-card shadow-lg transition-all duration-300 hover:shadow-2xl">
+            <div class="h-64 overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80" alt="Canopy Setup" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+              <span class="absolute top-4 right-4 bg-brand-magenta text-white text-xs font-bold px-3 py-1 rounded-full shadow">Single Wall</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-heading font-bold text-lg text-brand-slate">Fairy Lights & Foil Backdrop</h3>
+              <p class="text-sm text-gray-600 mt-1">Warm fairy light curtain with customizable lettering.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL DEALS & PACKAGES SECTION -->
+    <section id="packages-section" class="py-16 px-4">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+          <h2 class="font-heading text-3xl sm:text-4xl font-black text-brand-slate">Special Deals & All-Inclusive Packages</h2>
+          <p class="text-gray-600 mt-2">Transparent pricing. Zero hidden charges. Transport included!</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <!-- Package 1 -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative border border-pink-100 shadow-xl hover:scale-[1.02] transition-transform">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-magenta bg-pink-100 px-3 py-1 rounded-full">Budget Friendly</span>
+              <h3 class="font-heading font-black text-2xl text-brand-slate mt-3">Single Wall Birthday Special</h3>
+              <div class="my-4">
+                <span class="text-3xl font-black text-brand-magenta">PKR 4,500</span>
+              </div>
+              <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                <li class="flex items-center gap-2"><span>✨</span> 1 Wall Backdrop Curtain</li>
+                <li class="flex items-center gap-2"><span>🎈</span> Premium Balloon Arch (Standard Colors)</li>
+                <li class="flex items-center gap-2"><span>🎉</span> Happy Birthday Foil Banner</li>
+                <li class="flex items-center gap-2"><span>💡</span> LED Fairy Lights Strand</li>
+                <li class="flex items-center gap-2"><span>🎂</span> Cake Table Ring Stand</li>
+              </ul>
+            </div>
+            <button onclick="selectPackageAndScroll('Single Wall Birthday Special')" class="w-full bg-brand-slate hover:bg-black text-white font-heading font-bold py-3.5 rounded-2xl text-center transition-all">
+              Select Package
+            </button>
+          </div>
+
+          <!-- Package 2 (Best Seller) -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative border-2 border-brand-magenta shadow-2xl bg-white/90 scale-105 z-10">
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-brand-magenta to-brand-electric text-white text-xs font-bold uppercase px-4 py-1.5 rounded-full shadow-lg">
+              ⭐ Best Seller
+            </div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-magenta bg-pink-100 px-3 py-1 rounded-full">Most Popular</span>
+              <h3 class="font-heading font-black text-2xl text-brand-slate mt-3">Artificial Flower Canopy Tent</h3>
+              <div class="my-4">
+                <span class="text-4xl font-black text-brand-magenta">PKR 8,500</span>
+              </div>
+              <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                <li class="flex items-center gap-2"><span>⛺</span> Complete Canopy Tent Setup over Bed</li>
+                <li class="flex items-center gap-2"><span>🌹</span> Artificial Flower Vases & Accents</li>
+                <li class="flex items-center gap-2"><span>🌸</span> Rose Petals Path (Artificial/Fresh blend)</li>
+                <li class="flex items-center gap-2"><span>💡</span> LED Neon Sign ("Marry Me" or "Love")</li>
+                <li class="flex items-center gap-2"><span>✨</span> Fairy Lights Backdrop Wall</li>
+              </ul>
+            </div>
+            <button onclick="selectPackageAndScroll('Artificial Flower Canopy Tent')" class="w-full bg-gradient-to-r from-brand-magenta to-brand-electric text-white font-heading font-bold py-4 rounded-2xl text-center glow-magenta transition-all">
+              Select Package
+            </button>
+          </div>
+
+          <!-- Package 3 -->
+          <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between relative border border-pink-100 shadow-xl hover:scale-[1.02] transition-transform">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-brand-gold bg-yellow-100 px-3 py-1 rounded-full text-yellow-800">Ultra Luxury</span>
+              <h3 class="font-heading font-black text-2xl text-brand-slate mt-3">Fresh Rose Luxury Setup</h3>
+              <div class="my-4">
+                <span class="text-3xl font-black text-brand-magenta">PKR 14,000</span>
+              </div>
+              <ul class="space-y-3 text-sm text-gray-700 mb-8">
+                <li class="flex items-center gap-2"><span>🌹</span> 1,000+ Fresh Red Roses Heart Arch</li>
+                <li class="flex items-center gap-2"><span>🕯️</span> Scented Candle Pathway</li>
+                <li class="flex items-center gap-2"><span>🎭</span> Premium Velvet Backdrop Backdrop</li>
+                <li class="flex items-center gap-2"><span>🎈</span> 50+ Metallic Helium Ceiling Balloons</li>
+                <li class="flex items-center gap-2"><span>💫</span> Dedicated Senior Stylist Included</li>
+              </ul>
+            </div>
+            <button onclick="selectPackageAndScroll('Fresh Rose Luxury Setup')" class="w-full bg-brand-slate hover:bg-black text-white font-heading font-bold py-3.5 rounded-2xl text-center transition-all">
+              Select Package
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BOOKING ENGINE & DYNAMIC PRICE CALCULATOR -->
+    <section id="booking-section" class="py-16 px-4">
+      <div class="max-w-3xl mx-auto">
+        <div class="glass-card rounded-3xl neon-border shadow-2xl p-6 sm:p-10 relative">
+          <div class="mb-8 text-center">
+            <span class="text-xs font-bold text-brand-magenta tracking-widest uppercase">Instant Booking Engine</span>
+            <h2 class="font-heading text-3xl font-black text-brand-slate mt-1">Customize & Calculate Setup</h2>
+            <p class="text-sm text-gray-600">Select options below to view real-time total pricing.</p>
+          </div>
+
+          <form id="bookingForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+            <!-- 1. Event Type -->
+            <div>
+              <label class="block text-xs font-bold uppercase text-gray-700 mb-2">1. Select Event Type</label>
+              <select id="eventType" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none bg-white font-medium text-sm">
+                <option value="Birthday">Birthday Celebration</option>
+                <option value="Anniversary/Proposal">Anniversary / Proposal</option>
+                <option value="Baby Shower">Baby Shower / Welcome Baby</option>
+                <option value="Graduation">Graduation / Milestone</option>
+              </select>
+            </div>
+
+            <!-- 2. Main Package -->
+            <div>
+              <label class="block text-xs font-bold uppercase text-gray-700 mb-2">2. Main Package</label>
+              <select id="mainPackage" onchange="calculatePrice()" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none bg-white font-medium text-sm">
+                <option value="Single Wall Birthday Special" data-price="4500">Single Wall Birthday Special - PKR 4,500</option>
+                <option value="Artificial Flower Canopy Tent" data-price="8500" selected>Artificial Flower Canopy Tent (Best Seller) - PKR 8,500</option>
+                <option value="Fresh Rose Luxury Setup" data-price="14000">Fresh Rose Luxury Setup - PKR 14,000</option>
+              </select>
+            </div>
+
+            <!-- 3. Optional Add-ons -->
+            <div>
+              <label class="block text-xs font-bold uppercase text-gray-700 mb-2">3. Optional Add-ons</label>
+              <div class="space-y-3 bg-white/60 p-4 rounded-xl border border-gray-200">
+                <label class="flex items-center justify-between cursor-pointer text-sm">
+                  <span class="flex items-center gap-2">
+                    <input type="checkbox" value="2000" data-name="Helium Balloons Pack" onchange="calculatePrice()" class="addon-checkbox w-4 h-4 text-brand-magenta rounded focus:ring-brand-magenta">
+                    Helium Balloons Pack (20 Balloons)
+                  </span>
+                  <span class="font-bold text-gray-600">+PKR 2,000</span>
+                </label>
+                <label class="flex items-center justify-between cursor-pointer text-sm">
+                  <span class="flex items-center gap-2">
+                    <input type="checkbox" value="2500" data-name="Fresh Rose Bouquet" onchange="calculatePrice()" class="addon-checkbox w-4 h-4 text-brand-magenta rounded focus:ring-brand-magenta">
+                    Fresh Rose Bouquet (24 Stems)
+                  </span>
+                  <span class="font-bold text-gray-600">+PKR 2,500</span>
+                </label>
+                <label class="flex items-center justify-between cursor-pointer text-sm">
+                  <span class="flex items-center gap-2">
+                    <input type="checkbox" value="3000" data-name="Custom 2Lbs Cake" onchange="calculatePrice()" class="addon-checkbox w-4 h-4 text-brand-magenta rounded focus:ring-brand-magenta">
+                    Customized 2Lbs Fondant Cake
+                  </span>
+                  <span class="font-bold text-gray-600">+PKR 3,000</span>
+                </label>
+                <label class="flex items-center justify-between cursor-pointer text-sm">
+                  <span class="flex items-center gap-2">
+                    <input type="checkbox" value="1500" data-name="Polaroid Photo Wall" onchange="calculatePrice()" class="addon-checkbox w-4 h-4 text-brand-magenta rounded focus:ring-brand-magenta">
+                    Polaroid Photo Wall (12 Mini Prints)
+                  </span>
+                  <span class="font-bold text-gray-600">+PKR 1,500</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 4. Personal Details -->
+            <div class="space-y-4">
+              <label class="block text-xs font-bold uppercase text-gray-700">4. Booking & Contact Information</label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input type="text" id="fullName" placeholder="Full Name" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none text-sm">
+                <input type="tel" id="whatsappNum" placeholder="WhatsApp Number (e.g. 03001234567)" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none text-sm">
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <select id="karachiArea" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none bg-white text-sm">
+                  <option value="" disabled selected>Select Karachi Area</option>
+                  <option value="DHA / Clifton">DHA / Clifton</option>
+                  <option value="Gulshan-e-Iqbal / Gulistan-e-Johar">Gulshan-e-Iqbal / Gulistan-e-Johar</option>
+                  <option value="PECHS / Bahadurabad">PECHS / Bahadurabad</option>
+                  <option value="North Nazimabad / Nazimabad">North Nazimabad / Nazimabad</option>
+                  <option value="Malir / Cantt">Malir / Cantt</option>
+                  <option value="Other Area">Other Karachi Area</option>
+                </select>
+
+                <input type="datetime-local" id="eventDateTime" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-magenta focus:outline-none text-sm">
+              </div>
+            </div>
+
+            <!-- Price Display Box -->
+            <div class="bg-gradient-to-r from-brand-slate to-gray-800 text-white p-6 rounded-2xl flex items-center justify-between shadow-inner">
+              <div>
+                <span class="text-xs text-gray-400 font-semibold uppercase tracking-wider">Estimated Total</span>
+                <div class="text-3xl font-black text-brand-gold" id="totalPriceDisplay">PKR 8,500</div>
+              </div>
+              <div class="text-right text-xs text-gray-300">
+                <span>Free Transport</span><br>
+                <span>No hidden fees</span>
+              </div>
+            </div>
+
+            <!-- Main Submit Button -->
+            <button type="submit" class="w-full bg-gradient-to-r from-brand-magenta to-brand-electric hover:from-brand-electric hover:to-brand-magenta text-white font-heading font-bold py-4 rounded-2xl text-lg glow-magenta transition-all">
+              Review Order Summary & Details
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONFIRMATION MODAL POPUP -->
+  <div id="confirmationModal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="glass-card-dark text-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative animate-fade-in border border-pink-500/30">
+      
+      <!-- Modal Header -->
+      <div class="flex justify-between items-center pb-4 border-b border-gray-700">
+        <div>
+          <h3 class="font-heading font-bold text-2xl text-white">Order Summary</h3>
+          <p class="text-xs text-gray-400">Please review your setup specifications</p>
+        </div>
+        <span class="bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 text-xs font-bold px-3 py-1 rounded-full">
+          Step 2 of 2
+        </span>
+      </div>
+
+      <!-- Details Grid -->
+      <div class="py-6 space-y-3 text-sm">
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Customer Name:</span>
+          <span class="font-semibold text-white" id="summaryName">-</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">WhatsApp Phone:</span>
+          <span class="font-semibold text-white" id="summaryPhone">-</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Event Type:</span>
+          <span class="font-semibold text-white" id="summaryEvent">-</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Selected Package:</span>
+          <span class="font-semibold text-pink-400" id="summaryPackage">-</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Selected Add-ons:</span>
+          <span class="font-semibold text-white text-right" id="summaryAddons">None</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Location Area:</span>
+          <span class="font-semibold text-white" id="summaryArea">-</span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-800">
+          <span class="text-gray-400">Scheduled Date & Time:</span>
+          <span class="font-semibold text-white" id="summaryDateTime">-</span>
+        </div>
+        <div class="flex justify-between py-2 items-center bg-pink-950/40 px-3 rounded-xl border border-pink-500/30 mt-4">
+          <span class="text-base font-bold text-white">Final Total Amount:</span>
+          <span class="text-2xl font-black text-brand-gold" id="summaryTotal">PKR 0</span>
+        </div>
+      </div>
+
+      <!-- Advance Note -->
+      <div class="bg-amber-500/10 border border-amber-500/30 text-amber-200 p-3 rounded-xl text-xs mb-6 flex items-start gap-2">
+        <span>ℹ️</span>
+        <span><strong>Note:</strong> 50% Advance payment (via JazzCash / EasyPaisa / Bank Transfer) is required to lock your delivery slot.</span>
+      </div>
+
+      <!-- Modal Action Buttons -->
+      <div class="space-y-3">
+        <button onclick="sendToWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-heading font-bold py-3.5 rounded-xl shadow-lg flex items-center justify-center gap-2 transition-all">
+          <span>💬</span> Confirm & Send Order via WhatsApp
+        </button>
+        <button onclick="closeModal()" class="w-full bg-transparent hover:bg-gray-800 text-gray-300 font-semibold py-2.5 rounded-xl text-xs transition-all">
+          ← Back to Website / Edit Details
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING ELEMENTS -->
+  <!-- Bottom Right: Sticky WhatsApp Button -->
+  <a href="https://wa.me/923001234567?text=Hi%20DecorMagic,%20I%20want%20to%20book%20a%20home%20decoration%20setup." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl flex items-center justify-center transform hover:scale-110 transition-all glow-magenta" title="Direct WhatsApp Chat">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+    </svg>
+  </a>
+
+  <!-- Bottom Left: Interactive Live Chat Toggle -->
+  <div class="fixed bottom-6 left-6 z-40">
+    <button onclick="toggleChatWidget()" class="bg-brand-slate text-white p-3.5 rounded-full shadow-xl flex items-center gap-2 hover:bg-black transition-all border border-brand-magenta">
+      <span>💬</span>
+      <span class="text-xs font-bold hidden sm:inline">Ask DecorMagic</span>
+    </button>
+
+    <!-- Simple Chat Widget Card -->
+    <div id="chatWidget" class="hidden absolute bottom-16 left-0 w-72 glass-card-dark text-white p-4 rounded-2xl shadow-2xl border border-pink-500/30">
+      <div class="flex justify-between items-center mb-3 pb-2 border-b border-gray-700">
+        <span class="text-xs font-bold text-brand-gold">✨ DecorMagic Support</span>
+        <button onclick="toggleChatWidget()" class="text-xs text-gray-400">✕</button>
+      </div>
+      <p class="text-xs text-gray-300 mb-3">Hi there! Need help choosing the right decoration for your room size?</p>
+      <a href="https://wa.me/923001234567?text=Hi,%20I%20need%20help%20choosing%20a%20decor%20package." target="_blank" class="block w-full text-center bg-brand-magenta text-white text-xs font-bold py-2 rounded-lg">
+        Chat With Stylist
+      </a>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script>
+    // Dynamic Pricing Calculation
+    function calculatePrice() {
+      const packageSelect = document.getElementById('mainPackage');
+      const selectedOption = packageSelect.options[packageSelect.selectedIndex];
+      let total = parseInt(selectedOption.getAttribute('data-price')) || 0;
+
+      const checkboxes = document.querySelectorAll('.addon-checkbox:checked');
+      checkboxes.forEach(cb => {
+        total += parseInt(cb.value);
+      });
+
+      document.getElementById('totalPriceDisplay').innerText = `PKR ${total.toLocaleString()}`;
+      return total;
+    }
+
+    // Package Selection from Cards
+    function selectPackageAndScroll(packageName) {
+      const packageSelect = document.getElementById('mainPackage');
+      for (let i = 0; i < packageSelect.options.length; i++) {
+        if (packageSelect.options[i].value === packageName) {
+          packageSelect.selectedIndex = i;
+          break;
+        }
+      }
+      calculatePrice();
+      document.getElementById('booking-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Form Submission & Modal Trigger
+    let currentOrderData = {};
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+
+      const fullName = document.getElementById('fullName').value;
+      const whatsappNum = document.getElementById('whatsappNum').value;
+      const eventType = document.getElementById('eventType').value;
+      const mainPackage = document.getElementById('mainPackage').value;
+      const area = document.getElementById('karachiArea').value;
+      const dateTime = document.getElementById('eventDateTime').value;
+
+      const selectedAddons = [];
+      document.querySelectorAll('.addon-checkbox:checked').forEach(cb => {
+        selectedAddons.push(cb.getAttribute('data-name'));
+      });
+
+      const total = calculatePrice();
+
+      currentOrderData = {
+        fullName,
+        whatsappNum,
+        eventType,
+        mainPackage,
+        addons: selectedAddons.length > 0 ? selectedAddons.join(', ') : 'None',
+        area,
+        dateTime,
+        total
+      };
+
+      // Populate Modal Fields
+      document.getElementById('summaryName').innerText = fullName;
+      document.getElementById('summaryPhone').innerText = whatsappNum;
+      document.getElementById('summaryEvent').innerText = eventType;
+      document.getElementById('summaryPackage').innerText = mainPackage;
+      document.getElementById('summaryAddons').innerText = currentOrderData.addons;
+      document.getElementById('summaryArea').innerText = area;
+      document.getElementById('summaryDateTime').innerText = new Date(dateTime).toLocaleString();
+      document.getElementById('summaryTotal').innerText = `PKR ${total.toLocaleString()}`;
+
+      // Open Modal
+      document.getElementById('confirmationModal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('confirmationModal').classList.add('hidden');
+    }
+
+    // Send formatted WhatsApp Message
+    function sendToWhatsApp() {
+      const msg = `*NEW BOOKING ORDER - DecorMagic*%0A%0A` +
+        `*Customer Name:* ${currentOrderData.fullName}%0A` +
+        `*Phone:* ${currentOrderData.whatsappNum}%0A` +
+        `*Event Type:* ${currentOrderData.eventType}%0A` +
+        `*Package:* ${currentOrderData.mainPackage}%0A` +
+        `*Add-ons:* ${currentOrderData.addons}%0A` +
+        `*Karachi Area:* ${currentOrderData.area}%0A` +
+        `*Date/Time:* ${currentOrderData.dateTime}%0A` +
+        `*Total Price:* PKR ${currentOrderData.total.toLocaleString()}%0A%0A` +
+        `Please confirm slot availability and share advance payment details.`;
+
+      window.open(`https://wa.me/923001234567?text=${msg}`, '_blank');
+      closeModal();
+    }
+
+    // Gallery Category Filtering
+    function filterGallery(category) {
+      const items = document.querySelectorAll('.gallery-item');
+      const tabs = document.querySelectorAll('.gallery-tab');
+
+      tabs.forEach(tab => {
+        tab.classList.remove('bg-brand-magenta', 'text-white');
+        tab.classList.add('bg-white', 'text-gray-700');
+      });
+
+      event.target.classList.remove('bg-white', 'text-gray-700');
+      event.target.classList.add('bg-brand-magenta', 'text-white');
+
+      items.forEach(item => {
+        if (category === 'all' || item.classList.contains(category)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // Toggle Chat Widget
+    function toggleChatWidget() {
+      const chat = document.getElementById('chatWidget');
+      chat.classList.toggle('hidden');
+    }
+
+    // Initialize Price on Load
+    window.onload = calculatePrice;
+  </script>
+</body>
+</html>
